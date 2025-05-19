@@ -15,6 +15,8 @@ Carrier Thread: Es el hilo físico del sistema operativo que realmente ejecuta e
 
 Virtual Thread: Es un hilo lógico gestionado por la JVM, que puede ser suspendido y reanudado en diferentes carrier threads sin necesidad de intervención del sistema operativo.
 
+![image](https://github.com/user-attachments/assets/5ff2eec7-f710-4c51-8375-e6087ca9307e)
+
 
 **Bloqueo y escalabilidad**
 
